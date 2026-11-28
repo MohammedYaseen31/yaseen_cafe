@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.landing {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url('https://images6.alphacoders.com/870/thumb-1920-870574.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.landing .navbar {
+    width: 100%;
+    background-color: rgba(255,255,255,0.4);
+    color: black;
+    font-size: 25px;
+}
+
+.landing .navbar nav {
+    padding: 4vh 6vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+.landing .navbar nav .logo{
+    width: 30%;
+}
+.logo:hover{
+    font-size: 30px;
+    cursor: pointer;
+}
+.landing .navbar nav .year {
+    width: 30%;
+}
+
+.landing .navbar nav .year {
+    text-align: right;
+}
+nav .links{
+    width: 40%;
+}
+nav .links ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style: none;
+    font-weight:900;
+    height: 100%;
+    font-style: oblique;
+}
+
+ul li{
+    cursor: pointer;
+}
+
+ul li:hover{
+    font-size: 30px;
+}
+.landing .container{
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+    min-height: 60vh;
+    margin-top: 10vh;
+}
+
+.container .content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4vh;
+    width: 55%;
+    padding: 4vh 16vh;
+    min-height: 60vh;
+    color: white;
+    text-align: center;
+}
+.content .maintext{
+    width: 100%;
+}
+.maintext h1{
+    font-size: 65px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.content .handcraft{
+    width: 100%;
+}
+
+.handcraft h3{
+    font-style: oblique;
+    font-size: 40px;
+    padding: 0 6vh;
+}
+
+button{
+    padding: 2vh 4vh;
+    border-radius: 10px;
+    font-size: medium;
+    background: brown;
+    color: white;
+    font-weight: bolder;
+    cursor: pointer;
+    font-style: italic;
+}
+
+button:hover{
+    box-shadow: 3px 3px 4px gray;
+    background-color: white;
+    color: brown;
+}
+
+.cardcontainer{
+    width: 100%;
+    padding: 0 8vh;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.cardcontainer .card{
+    padding: 2vh 4vh;
+    font-weight: bold;
+    font-size: 30px;
+}
